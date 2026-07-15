@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>応募フォーム｜STANDARD DONUTS フランチャイズ店 採用サイト</title>
+<meta name="description" content="STANDARD DONUTS フランチャイズ新店舗のアルバイト・正社員応募フォーム。約3分で完了。見学・カジュアル面談の申し込みもこちらから。">
+<meta name="robots" content="noindex">
+<!-- TODO: ドメイン確定後に <link rel="canonical" href="絶対URL"> を追加 -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="応募フォーム｜STANDARD DONUTS フランチャイズ店 採用サイト">
+<meta property="og:description" content="約3分で完了。見学・カジュアル面談の申し込みもこちらから。">
+<meta property="og:url" content="entry.html">
+<meta property="og:image" content="assets/img/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%23E8A13D'/%3E%3Ccircle cx='50' cy='50' r='15' fill='%23F7F2EA'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Noto+Sans+JP:wght@400;500;700;900&family=Klee+One:wght@600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Noto+Sans+JP:wght@400;500;700;900&family=Klee+One:wght@600&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="header">
+  <div class="wrap header__inner">
+    <a class="header__brand" href="index.html" aria-label="採用サイトトップへ戻る">
+      <img class="header__logo" src="assets/img/logo-h.webp" alt="STANDARD DONUTS" width="1076" height="137">
+      <span class="header__tag">採用サイト</span>
+    </a>
+    <a class="header__cta" href="index.html#jobs">募集要項を見る</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="page-hero">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="index.html">採用トップ</a> / 応募フォーム</p>
+      <h1>応募フォーム</h1>
+      <p>所要時間は約3分。「見学だけ」「話を聞くだけ」もこのフォームからどうぞ。</p>
+    </div>
+  </div>
+
+  <div class="wrap form-page">
+    <div class="form-card">
+      <!-- TODO: 運用開始時に action を実際の送信先(Googleフォーム/formrun/LINE連携等)へ接続する -->
+      <form id="entryForm" action="thanks.html" method="get" novalidate>
+        <div class="form-group" id="g-type">
+          <span class="form-label" id="label-type">希望する応募区分<span class="req">必須</span></span>
+          <div class="radio-cards" role="radiogroup" aria-labelledby="label-type">
+            <label><input type="radio" name="type" value="part" required>
+              <span>アルバイト・パート<small>高校生・大学生歓迎/時給1,180円〜/週3日〜</small></span></label>
+            <label><input type="radio" name="type" value="full" required>
+              <span>正社員(店長候補)<small>月給25万円〜45万円/未経験歓迎</small></span></label>
+            <label><input type="radio" name="type" value="visit" required>
+              <span>まずは見学・カジュアル面談<small>応募前のお店見学・ドーナツ試食つき</small></span></label>
+          </div>
+          <p class="form-error">応募区分を選択してください。</p>
+        </div>
+
+        <div class="form-group" id="g-name">
+          <label class="form-label" for="f-name">お名前<span class="req">必須</span></label>
+          <input type="text" id="f-name" name="name" autocomplete="name" placeholder="例)温度 花子" required>
+          <p class="form-error">お名前を入力してください。</p>
+        </div>
+
+        <div class="form-group" id="g-kana">
+          <label class="form-label" for="f-kana">ふりがな<span class="req">必須</span></label>
+          <input type="text" id="f-kana" name="kana" placeholder="例)おんど はなこ" required>
+          <p class="form-error">ふりがなを入力してください。</p>
+        </div>
+
+        <div class="form-group" id="g-status">
+          <label class="form-label" for="f-status">ご状況<span class="req">必須</span></label>
+          <select id="f-status" name="status" required>
+            <option value="">選択してください</option>
+            <option>高校生</option>
+            <option>大学生・短大生・専門学生</option>
+            <option>フリーター</option>
+            <option>社会人(在職中)</option>
+            <option>社会人(離職中)</option>
+            <option>その他</option>
+          </select>
+          <p class="form-error">ご状況を選択してください。</p>
+        </div>
+
+        <div class="form-group" id="g-tel">
+          <label class="form-label" for="f-tel">電話番号<span class="req">必須</span></label>
+          <input type="tel" id="f-tel" name="tel" autocomplete="tel" inputmode="tel" placeholder="例)090-1234-5678" required pattern="[0-9\-+() ]{10,}">
+          <p class="form-error">電話番号を入力してください(ハイフンあり・なしどちらでも可)。</p>
+        </div>
+
+        <div class="form-group" id="g-mail">
+          <label class="form-label" for="f-mail">メールアドレス<span class="req">必須</span></label>
+          <input type="email" id="f-mail" name="email" autocomplete="email" inputmode="email" placeholder="例)hello@example.com" required>
+          <p class="form-error">メールアドレスの形式をご確認ください。</p>
+        </div>
+
+        <div class="form-group">
+          <span class="form-label">希望シフト(アルバイトの方)<span class="opt">任意</span></span>
+          <div class="check-row">
+            <label><input type="checkbox" name="shift" value="平日朝">平日の朝〜昼</label>
+            <label><input type="checkbox" name="shift" value="平日夕方">平日の放課後・夕方</label>
+            <label><input type="checkbox" name="shift" value="土日祝">土日祝</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="f-msg">質問・伝えておきたいこと<span class="opt">任意</span></label>
+          <textarea id="f-msg" name="message" rows="4" placeholder="例)テスト期間のシフトについて相談したいです/部活が水・金にあります など"></textarea>
+        </div>
+
+        <div class="form-submit">
+          <button class="btn btn--primary" type="submit">この内容で応募する</button>
+          <p class="form-privacy">送信いただいた個人情報は、採用選考のご連絡のみに使用します。</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer__copy">&copy; 2026 STANDARD DONUTS Franchise Recruiting.「STANDARD DONUTS」は株式会社 温度のブランドです。</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  /* クエリで応募区分をプリセット */
+  var params = new URLSearchParams(location.search);
+  var type = params.get("type");
+  if (type) {
+    var radio = document.querySelector('input[name="type"][value="' + type + '"]');
+    if (radio) radio.checked = true;
+  }
+  /* 送信前バリデーション */
+  var form = document.getElementById("entryForm");
+  form.addEventListener("submit", function (e) {
+    var ok = true;
+    var groups = [
+      { id: "g-type", valid: !!form.querySelector('input[name="type"]:checked') },
+      { id: "g-name", valid: form.name.value.trim() !== "" },
+      { id: "g-kana", valid: form.kana.value.trim() !== "" },
+      { id: "g-status", valid: form.status.value !== "" },
+      { id: "g-tel", valid: /^[0-9\-+() ]{10,}$/.test(form.tel.value.trim()) },
+      { id: "g-mail", valid: form.email.checkValidity() && form.email.value.trim() !== "" }
+    ];
+    groups.forEach(function (g) {
+      var el = document.getElementById(g.id);
+      el.classList.toggle("has-error", !g.valid);
+      if (!g.valid) ok = false;
+    });
+    if (!ok) {
+      e.preventDefault();
+      var firstError = document.querySelector(".form-group.has-error");
+      if (firstError) firstError.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  });
+})();
+</script>
+</body>
+</html>
